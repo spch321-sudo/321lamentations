@@ -2,7 +2,7 @@
 const MEM_BOOK = "Lamentations", MEM_REF = "Lamentations", MEM_ABBR = ["Lam"], MEM_UNIT = "Chapter", MEM_APP = "321 Lamentations Study Notes";
 const MEM_BANK = {
   1: { ask: ["When this city cries out to the LORD, what state does she say she is in?", 20, 20], cloze: ["Look", "distress"],
-       keys: [["Alone", "The city that was full of people — how she now sits solitary", "1:1–11"], ["Look", "She calls all who pass by to look and see her sorrow, with which the LORD has afflicted her", "1:12–17"], ["Righteous", "She confesses that the LORD is righteous, and still cries out to him", "1:18–22"]],
+       keys: [["Alone", "The city that was full of people — how she now sits solitary", "1:1–11"], ["Look", "She calls all who pass by to look and see her sorrow, with which the LORD has afflicted her", "1:9–17"], ["Righteous", "She confesses that the LORD is righteous, and still cries out to him", "1:18–22"]],
        pic: "A city gate stands half closed and the street is empty; a woman sits alone on the ground. She lifts both hands toward the sky, and in the sky a pair of eyes is looking down at her." },
   2: { ask: ["In the night, at the beginning of the watches, what are we to do before the face of the Lord?", 19, 19], cloze: ["heart like water", "beginning of the watches"],
        keys: [["Anger", "In his anger the Lord has covered the daughter of Zion with a cloud", "2:1–10"], ["Tears", "My eyes fail with tears, because of the destruction of the daughter of my people", "2:11–17"], ["Cry Out", "Arise, cry out; pour out your heart like water before the face of the Lord", "2:18–22"]],
